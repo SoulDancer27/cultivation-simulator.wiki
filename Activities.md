@@ -6,7 +6,8 @@ The main concept that determines activity is this:
 * might reward player stats, skills and items
 * might cost player stats, skills and items
 
-## The Components folder provides basic cards of several types to display activities
+## Basic cards
+The Components folder provides basic cards of several types to display activities
 1. Generic activity card
 Provides basic information necessary. Can be used for any activity. Provides activity name, followed by stat reward, skill reward and items reward. The price is displayed on the right (if any). Also shows times completed counter and the progress bar at the bottom.
 
