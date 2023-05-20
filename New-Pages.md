@@ -41,3 +41,6 @@ export const NavigationBarPages = [
    )}
 ```
 **You can use generic actions page, or write your own custom pages**
+
+
+![image](https://github.com/SoulDancer27/cultivation-simulator/assets/34806883/be0e5781-fb8e-4881-825f-0a6dc4d93569)
