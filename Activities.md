@@ -1,4 +1,4 @@
-# Activities
+
 Activity is an abstract object, that can represent a lot of actions, player can do in game. You can see type definition in GameConstants/Activity.d.ts.
 The main concept that determines activity is this:
 * requires active focus, character can only do 1 activity at a time
