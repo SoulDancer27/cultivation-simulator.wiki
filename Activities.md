@@ -15,6 +15,7 @@ Provides basic information necessary. Can be used for any activity. Provides act
 
 2. Mining/Gathering type activity card.
 Can be used for activities that yield items or materials. Displays item image in the top right corner.
+
 ![image](https://github.com/SoulDancer27/cultivation-simulator/assets/34806883/828120f3-ba4a-493c-b71c-08347ceaf802)
 
 3. Crafting type activity card.
