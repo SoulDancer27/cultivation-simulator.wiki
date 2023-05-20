@@ -1,4 +1,4 @@
-# New Pages
+
 You can create new pages on the navigation bar to implement new systems. This process includes several steps:
 1. Add description file to the GameConstants directory (see Training.ts or CultivationManuals.ts for reference)
 2. Add it to the GameContext/GameContent.ts
