@@ -1,4 +1,4 @@
-# Player Skills and Stats
+
 Character can have an unlimited amount of stats and skills, that have influence on the game.
 
 ## Adding new skills and stats
