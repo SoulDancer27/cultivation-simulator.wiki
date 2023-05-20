@@ -40,6 +40,6 @@ export const playerSkills: PlayerSkills = {
 
 ![image](https://github.com/SoulDancer27/cultivation-simulator/assets/34806883/11acb0a2-d4d9-429a-8227-c8789d974202)
 
-## Now you can use the new stat, skill in creating activities, crafting items, cultivation manuals and all of the existing game mechanics.
+**Now you can use the new stat, skill in creating activities, crafting items, cultivation manuals and all of the existing game mechanics.**
 
 For examples see corresponding pages.
