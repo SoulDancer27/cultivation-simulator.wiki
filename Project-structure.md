@@ -1,4 +1,4 @@
-# Project Structure
+
 The project is divided into 3 major parts:
 * Game Constants - provide descriptions of the in game items, activities, player stats and so on (src/GameConstants)
 * Game Engine - runs game loop, provides in-game logic implementation (src/GameEngine)
